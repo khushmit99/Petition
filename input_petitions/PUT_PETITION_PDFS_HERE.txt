@@ -1,0 +1,184 @@
+PETITION-AUTOMATION - DROP SCANNED PETITION PDFS HERE & COMMAND REFERENCE
+
+always run after \PETITION-automation
+
+=======================================================================
+
+THE 3 STANDARD FOLDERS
+----------------------
+  1. Input PDFs     : input_petitions\
+     -> Drop your scanned Hindi MACT petition PDF files (*.pdf) here.
+     -> Files placed here are strictly READ-ONLY. They are never modified, moved, or deleted....
+
+  2. Verify Excel   : output\excel_review\Master_Review_Upgraded.xlsx
+     -> Review and approve extracted rows in this workbook after Stage A.
+
+  3. Final Letters  : output\runs\latest_letters\generated_letters\
+     -> Collect your final 1-page Word (.docx) and PDF (.pdf) letters here after Stage B.
+
+
+========================================================================
+1. ONE-CLICK WINDOWS LAUNCHERS (RECOMMENDED FOR DAILY USE)
+========================================================================
+  setup.bat
+    What it does: First-time setup. Checks Python, installs/updates dependencies
+    from requirements.txt, verifies Tesseract OCR + Hindi ('hin') pack and
+    Microsoft Word COM automation, creates standard folders, and runs a smoke test.
+
+  run_petition.bat
+    What it does: Opens the interactive daily launcher showing all 3 folders:
+      [1] Extract PDFs to Excel (Stage A)
+          -> Press Enter to read input_petitions\ (or type samples), writes Excel,
+             and opens output\excel_review\ in File Explorer.
+      [2] Generate Letters from APPROVED Excel Rows (Stage B)
+          -> Processes ONLY rows where Review_Status == APPROVED, saves 1-page
+             DOCX & PDF letters to output\runs\latest_letters\generated_letters\,
+             and opens that folder in File Explorer.
+      [3] Generate Letters for APPROVED + READY Rows (Stage B)
+          -> Same as [2], plus processes rows marked READY automatically.
+      [4] Run Full Verification Tests
+          -> Runs all unit and integration tests (py -m unittest discover -v).
+      [5] Exit
+
+
+========================================================================
+2. STAGE A - EXTRACT PETITION PDFS TO EXCEL (CLI COMMANDS)
+========================================================================
+  python src/production/cli.py extract-to-excel
+    What it does: Default zero-flag Stage A run. Reads all *.pdf files from
+    input_petitions\, runs 300 DPI OCR + parser, sets Letter_Date to today,
+    and writes output\excel_review\Master_Review_Upgraded.xlsx.
+
+  python src/production/cli.py extract-to-excel --folder samples
+    What it does: Extracts all *.pdf files from a specific folder (e.g. samples\)
+    instead of input_petitions\.
+
+  python src/production/cli.py extract-to-excel --files "input_petitions\case1.pdf" "input_petitions\case2.pdf"
+    What it does: Extracts only the listed PDF file(s) instead of an entire folder.
+
+  python src/production/cli.py extract-to-excel --output output/excel_review/My_Batch.xlsx
+    What it does: Saves the generated Excel workbook to a custom file path.
+
+  python src/production/cli.py extract-to-excel --folder samples --cache-dir output/excel_review/extracted_json
+    What it does: Fast rebuild of the Excel workbook from cached *_record.json
+    files without re-running slow Tesseract OCR.
+
+
+========================================================================
+3. EXCEL VERIFICATION CHECKLIST (BETWEEN STAGE A & STAGE B)
+========================================================================
+  1. Open: output\excel_review\Master_Review_Upgraded.xlsx
+  2. Check/edit any amber-highlighted cells (Insured_Name_Eng, Driver_Name_Eng,
+     Vehicle_Reg_No, Accident_Date, MACT_Case_No, Claim_No, etc.).
+  3. Set Generate_Insured_Letter / Generate_Driver_Letter to YES or NO.
+  4. Change Review_Status (Column C) to APPROVED for rows you want to print.
+  5. Save (Ctrl + S) and CLOSE Excel before running Stage B.
+
+
+========================================================================
+4. STAGE B - GENERATE 1-PAGE WORD & PDF LETTERS (CLI COMMANDS)
+========================================================================
+  python src/production/cli.py generate-from-excel
+    What it does: Default zero-flag Stage B run. Reads
+    output\excel_review\Master_Review_Upgraded.xlsx, processes ONLY APPROVED rows,
+    creates 1-page .docx and .pdf letters in output\runs\latest_letters\generated_letters\,
+    runs QA-01 to QA-10 checks, and writes generation_audit_log.json + *_with_log.xlsx.
+
+  python src/production/cli.py generate-from-excel --include-ready
+    What it does: Processes BOTH APPROVED and READY rows (skips NEEDS_REVIEW).
+
+  python src/production/cli.py generate-from-excel --excel output/excel_review/My_Batch.xlsx --run-dir output/runs/my_run
+    What it does: Uses a custom edited Excel workbook and saves generated letters
+    and audit logs into a custom run folder.
+
+
+========================================================================
+5. DIRECT / PILOT CLI COMMANDS (ADVANCED WORKFLOW)
+========================================================================
+  python src/production/cli.py --pilot --auto-review-blank
+    What it does: Runs the controlled 3-petition pilot batch directly without Excel,
+    leaving flagged review fields blank per R3-02.
+
+  python src/production/cli.py --files "samples\petition_copy_19.pdf" --dry-run
+    What it does: Runs extraction and schema validation only without generating letters.
+
+  python src/production/cli.py --files "samples\petition_copy_19.pdf" --interactive
+    What it does: Prompts interactively in the terminal to approve/correct each
+    flagged field before generating the letter.
+
+  Additional Direct/Pilot Flags:
+    --allow-duplicates   Re-process PDFs even if already in logs/file_hash_registry.json
+    --cache-dir <dir>    Reuse cached JSON extraction records
+
+
+========================================================================
+6. TESTING & SAFETY VERIFICATION COMMANDS
+========================================================================
+  py -m unittest discover
+    What it does: Runs the full unit and integration test suite (all tests must PASS).
+
+  py -m unittest discover -v
+    What it does: Runs the full test suite with detailed per-test pass/fail names.
+
+  powershell -Command "Get-FileHash 'templates/master_template.doc','templates/134 C Letter - Insured Visit - Death Case.doc' -Algorithm SHA256"
+    What it does: Verifies that both protected read-only master .doc templates
+    are completely untouched (matches baseline SHA-256 checksums).
+
+3. EXCEL VERIFICATION CHECKLIST (BETWEEN STAGE A & STAGE B)
+========================================================================
+  1. Open: output\excel_review\Master_Review_Upgraded.xlsx
+  2. Check/edit any amber-highlighted cells (Insured_Name_Eng, Driver_Name_Eng,
+     Vehicle_Reg_No, Accident_Date, MACT_Case_No, Claim_No, etc.).
+  3. Set Generate_Insured_Letter / Generate_Driver_Letter to YES or NO.
+  4. Change Review_Status (Column C) to APPROVED for rows you want to print.
+  5. Save (Ctrl + S) and CLOSE Excel before running Stage B.
+
+
+========================================================================
+4. STAGE B - GENERATE 1-PAGE WORD & PDF LETTERS (CLI COMMANDS)
+========================================================================
+  python src/production/cli.py generate-from-excel
+    What it does: Default zero-flag Stage B run. Reads
+    output\excel_review\Master_Review_Upgraded.xlsx, processes ONLY APPROVED rows,
+    creates 1-page .docx and .pdf letters in output\runs\latest_letters\generated_letters\,
+    runs QA-01 to QA-10 checks, and writes generation_audit_log.json + *_with_log.xlsx.
+
+  python src/production/cli.py generate-from-excel --include-ready
+    What it does: Processes BOTH APPROVED and READY rows (skips NEEDS_REVIEW).
+
+  python src/production/cli.py generate-from-excel --excel output/excel_review/My_Batch.xlsx --run-dir output/runs/my_run
+    What it does: Uses a custom edited Excel workbook and saves generated letters
+    and audit logs into a custom run folder.
+
+
+========================================================================
+5. DIRECT / PILOT CLI COMMANDS (ADVANCED WORKFLOW)
+========================================================================
+  python src/production/cli.py --pilot --auto-review-blank
+    What it does: Runs the controlled 3-petition pilot batch directly without Excel,
+    leaving flagged review fields blank per R3-02.
+
+  python src/production/cli.py --files "samples\petition_copy_19.pdf" --dry-run
+    What it does: Runs extraction and schema validation only without generating letters.
+
+  python src/production/cli.py --files "samples\petition_copy_19.pdf" --interactive
+    What it does: Prompts interactively in the terminal to approve/correct each
+    flagged field before generating the letter.
+
+  Additional Direct/Pilot Flags:
+    --allow-duplicates   Re-process PDFs even if already in logs/file_hash_registry.json
+    --cache-dir <dir>    Reuse cached JSON extraction records
+
+
+========================================================================
+6. TESTING & SAFETY VERIFICATION COMMANDS
+========================================================================
+  py -m unittest discover
+    What it does: Runs the full unit and integration test suite (all tests must PASS).
+
+  py -m unittest discover -v
+    What it does: Runs the full test suite with detailed per-test pass/fail names.
+
+  powershell -Command "Get-FileHash 'templates/master_template.doc','templates/134 C Letter - Insured Visit - Death Case.doc' -Algorithm SHA256"
+    What it does: Verifies that both protected read-only master .doc templates
+    are completely untouched (matches baseline SHA-256 checksums).
