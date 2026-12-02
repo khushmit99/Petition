@@ -1,0 +1,114 @@
+{
+  "petition_record_version": "1.0",
+  "source_file": "23362_petition.pdf",
+  "case": {
+    "case_number": null,
+    "court_name": "न्यायालय :- माननीय सदस्य महोदय, x मोटर दुर्घटना दावा अधिकरण-कुक्षी, जिला-घार, Hove के समक्ष -",
+    "court_location": "Kukshi, Dhar(MADHYA PRADESH)",
+    "filing_date": "25/09/2026",
+    "notice_issue_date": "24/09/2026",
+    "next_hearing_date": "09/10/2026",
+    "claim_amount_inr": "15,00,000",
+    "confidence": 0.95,
+    "source_evidence": "न्यायालय :- माननीय सदस्य महोदय, x\n\nमोटर दुर्घटना दावा अधिकरण-कुक्षी, जिला-घार, Hove के समक्ष -",
+    "source_page": 2
+  },
+  "parties": [
+    {
+      "role": "claimant",
+      "name_hindi": "रमेश पिता खुमसिंह बामनिया",
+      "name_english": "Ramesh S/o Khumsingh Bamaniya",
+      "age": 49,
+      "address_line1": "ग्राम clear, तहसील-कुक्षी, जिला-धार, मप्र, — आवेदक",
+      "address_line2": "District - घार M.P.",
+      "city": "घार",
+      "state": "Madhya Pradesh",
+      "confidence": 0.95,
+      "review_flag": false,
+      "source_page": 2,
+      "source_evidence": "रमेश पिता खुमसिंह बामनिया, जांति-भीलांला, उम्र-49 वर्ष, et"
+    },
+    {
+      "role": "injured_person",
+      "name_hindi": "रमेश पिता खुमसिंह बामनिया",
+      "name_english": "Ramesh S/o Khumsingh Bamaniya",
+      "is_same_as_claimant": true,
+      "confidence": 0.95,
+      "review_flag": false,
+      "source_page": 2,
+      "source_evidence": "प्रार्थी स्वयं घायल हैं (Claimant himself is injured)"
+    },
+    {
+      "role": "driver",
+      "name_hindi": "संदीप पिता प्रतापसिंह टेगोर",
+      "name_english": "Sandeep S/o Pratapsingh Tegor",
+      "address_line1": "ग्राम आली सुस्तीपुरा,",
+      "address_line2": "District - Dhar M.P.",
+      "confidence": 0.95,
+      "review_flag": false,
+      "source_page": 2,
+      "source_evidence": "0. संदीप पिता प्रतापसिंह टेगोर, जाति-भीलाला, 4 उम्र-39 वर्ष, धंधा-ज्रॉयव्हरी, निवासी-ग्राम आली सुस्तीपुरा, तहसील-कुक्षी,"
+    },
+    {
+      "role": "vehicle_owner",
+      "name_hindi": "अर्जुन पिता केरमसिंह मण्डलोई",
+      "name_english": "Arjun S/o Keramsingh Mandloi",
+      "address_line1": "ग्राम आली सुस्तीपुरा",
+      "address_line2": "District - Dhar M.P.",
+      "confidence": 0.95,
+      "review_flag": false,
+      "source_page": 2,
+      "source_evidence": "02. अर्जुन पिता केरमसिंह मण्डलोई, जाति-भीलाला _ उम्र--26 वर्ष, धंघा-वाहन मालिक, निवासी-ग्राम आली सुस्तीपुरा तहसील--कुक्ष"
+    },
+    {
+      "role": "insurance_company",
+      "short_slug": "chola",
+      "name_hindi": "चौलामण्डलम एम,एस, जनरल wey रेस कंपनी y ”",
+      "name_english": "Cholamandalam M S General Insurance Ltd.",
+      "name_kruti_dev": "pksykeaMye ,e ,l TkUkjy ba’;ksjsal dEiuh fy-",
+      "branch": "Indore (Page 2) / Bhopal (Page 5)",
+      "cc_line": "CC: 1. Cholamandalam M S General Insurance Ltd., [Branch ambiguous: Indore / Bhopal].",
+      "confidence": 0.9,
+      "review_flag": true,
+      "source_page": 2,
+      "source_evidence": "Page 1: चौलामण्डलम एम,एस, जनरल wey रेस कंपनी y ”; Page 2: चौलामण्डलम TARE. जनरल इंश्योरेन्स कम्पनी लिमिटेड,; Page 5: i“ aii md \"i चौलामण्डलम एम.एस. जनरल इंश्यो. क.",
+      "notes": "Two distinct office addresses specified in petition: Indore office on Page 2 and Bhopal office on Page 5. Branch not assumed; flagged for review.",
+      "policy_number": "340/00772734/"
+    }
+  ],
+  "vehicle": {
+    "registration_number": "MP-44-NH-9244",
+    "vehicle_type": "मोटर सायकल (Two Wheeler)",
+    "confidence": 0.85,
+    "source_evidence": "रजिस्ट्रेशन\nकमांक MP 44NH9244",
+    "source_page": 4,
+    "raw_candidates": [
+      "MP 44NH9244 (Page 4)",
+      "MP 4 NH 9244 (Page 6)",
+      "MP 4 NH 9244 (Page 6)",
+      "MP 44 NH 9244 (Page 7)"
+    ],
+    "review_flag": true,
+    "notes": "Conflicting raw OCR readings detected across pages: MP 44NH9244 (Page 4), MP 4 NH 9244 (Page 6), MP 4 NH 9244 (Page 6), MP 44 NH 9244 (Page 7). Physical character stroke analysis indicates digit '11' (21px vertical stems with serifs), but raw full-page OCR reads '44' or '4'. Preserved raw candidates and marked for human review without automatic assumption."
+  },
+  "accident": {
+    "date": "27/03/2026",
+    "time": "शाम के 07:00 बजे",
+    "location": "कुक्षी-अलिराजपुर रोड, ग्राम Set",
+    "police_station": "कुक्षी",
+    "crime_number": null,
+    "confidence": 0.95,
+    "source_evidence": "दुर्घटना दिनॉक 27/03/2026",
+    "source_page": 6
+  },
+  "extraction_report": {
+    "source_file": "23362_petition.pdf",
+    "overall_confidence": 0.85,
+    "requires_human_review": true,
+    "missing_fields": [
+      "case.case_number (blank on filing)"
+    ],
+    "parties_extracted_count": 5,
+    "ocr_engine": "Tesseract 5.x (hin+eng, 300 DPI)"
+  }
+}

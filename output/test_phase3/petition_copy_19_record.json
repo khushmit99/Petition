@@ -1,0 +1,122 @@
+{
+  "petition_record_version": "1.0",
+  "source_file": "petition_copy_19.pdf",
+  "case": {
+    "case_number": null,
+    "claim_number": null,
+    "court_name": "मोटर दुर्घटना दावा अधिकरण,झाबुआ जिला",
+    "court_location": "Jhabua(MADHYA PRADESH)",
+    "filing_date": null,
+    "notice_issue_date": null,
+    "next_hearing_date": null,
+    "claim_amount_inr": "45,00,000",
+    "confidence": 0.95,
+    "source_evidence": "मोटर दुर्घटना दावा अधिकरण,झाबुआ जिला",
+    "source_page": 1
+  },
+  "parties": [
+    {
+      "role": "claimant",
+      "name_hindi": "झीतरा पिता वालचंद मेंडा",
+      "name_english": "Jheetra S/o Walchand Menda",
+      "age": 60,
+      "address_line1": "ग्राम भुतखेंडी",
+      "address_line2": "District - Jhabua M.P.",
+      "city": "झाबुआ",
+      "state": "Madhya Pradesh",
+      "claimant_count": 1,
+      "has_co_claimants": false,
+      "co_claimants_suffix": null,
+      "confidence": 0.95,
+      "review_flag": false,
+      "had_latin_noise": false,
+      "source_page": 1,
+      "source_evidence": "झीतरा पिता वालचंद मेंडा आयु 6८ ० साल"
+    },
+    {
+      "role": "injured_person",
+      "name_hindi": "झीतरा पिता वालचंद मेंडा",
+      "name_english": "Jheetra S/o Walchand Menda",
+      "injury_type": "injury",
+      "is_same_as_claimant": true,
+      "confidence": 0.95,
+      "review_flag": false,
+      "had_latin_noise": false,
+      "source_page": 1,
+      "source_evidence": "घायल का नाम : झीतरा मेंडा | घायल के पिता का नाम : वालचंद मेंडा"
+    },
+    {
+      "role": "insurance_company",
+      "short_slug": "bajaj",
+      "name_hindi": "46-.. वाहन की बीमा कंपनी",
+      "name_english": "Bajaj Allianz General Insurance Co. Ltd.",
+      "name_kruti_dev": "ctkt ,fy;kat TkUkjy ba’;ksjsal dEiuh fy-",
+      "branch": "Indore branch",
+      "primary_branch": "Indore",
+      "cc_line": "CC: 1. Bajaj Allianz General Insurance Co. Ltd., Indore branch.",
+      "confidence": 0.95,
+      "review_flag": false,
+      "source_page": 1,
+      "source_evidence": "Page 3: 46-.. वाहन की बीमा कंपनी; Page 4: उक्त वाहन का स्वामी एवं विपक्षी Mar 03 Sad वाहन को बीमीत करने वाली बीमा"
+    },
+    {
+      "role": "driver",
+      "name_hindi": "दरियावसिंह पिता हटु डामोंर",
+      "name_english": "Dariyavsingh S/o Hatu Damor",
+      "address_line1": "ग्राम बुचाडुंगरी तहसील रानापुर",
+      "address_line2": "District - Jhabua (M.P.)",
+      "confidence": 0.95,
+      "review_flag": false,
+      "had_latin_noise": false,
+      "source_page": 1,
+      "source_evidence": "_ 04). दरियावसिंह पिता हटु डामोंर आयु 35 साल (वाहन चालक) निवासी ग्राम बुचाडुंगरी तहसील रानापुर जिला झाबुआ मण0प्र0 ं"
+    },
+    {
+      "role": "vehicle_owner",
+      "name_hindi": "नरसिंह पिता गोर्वधन डामोर",
+      "name_english": "Narsingh S/o Govardhan Damor",
+      "address_line1": "ग्राम बुचाडुंगरी तहसील रानापुर",
+      "address_line2": "District - Jhabua (M.P.)",
+      "confidence": 0.95,
+      "review_flag": false,
+      "had_latin_noise": false,
+      "source_page": 1,
+      "source_evidence": "02) . नरसिंह पिता गोर्वधन डामोर आयु 50 साल (वाहन चालक) ं निवासी ग्राम बुचाडुंगरी तहसील रानापुर जिला झाबुआ म0प्र0 ं"
+    }
+  ],
+  "vehicle": {
+    "registration_number": "MP-45-ZK-7118",
+    "vehicle_type": "मोटर सायकल (Two Wheeler)",
+    "confidence": 0.95,
+    "raw_candidates": [
+      "MP45ZK7118"
+    ],
+    "source_evidence": "MP45ZK7118",
+    "source_page": 0,
+    "review_flag": false
+  },
+  "accident": {
+    "date": "04/06/2026",
+    "time": "शाम 07.30 बजे",
+    "location": null,
+    "police_station": "रानापुर",
+    "crime_number": null,
+    "confidence": 0.95,
+    "source_evidence": "दुर्घटना दिनांक, समय एवं . स्थान का विवरण : दिनांक 04/06/2026",
+    "source_page": 2
+  },
+  "extraction_report": {
+    "source_file": "petition_copy_19.pdf",
+    "overall_confidence": 0.8,
+    "requires_human_review": true,
+    "missing_fields": [
+      "case.case_number (blank on filing)"
+    ],
+    "parties_extracted_count": 5,
+    "claimant_count": 1,
+    "has_co_claimants": false,
+    "co_claimants_suffix": null,
+    "combined_driver_owner": false,
+    "ocr_engine": "Tesseract 5.x (hin+eng, 300 DPI)"
+  }
+}

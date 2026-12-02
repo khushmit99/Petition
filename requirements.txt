@@ -1,0 +1,6 @@
+python-docx
+openpyxl
+pymupdf
+pytesseract
+Pillow
+pywin32

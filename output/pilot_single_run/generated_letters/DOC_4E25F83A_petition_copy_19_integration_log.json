@@ -1,0 +1,27 @@
+{
+  "source_file": "petition_copy_19.pdf",
+  "generated_docx": "output\\pilot_single_run\\generated_letters\\DOC_4E25F83A_petition_copy_19_letter.docx",
+  "generated_pdf": "output\\pilot_single_run\\generated_letters\\DOC_4E25F83A_petition_copy_19_letter.pdf",
+  "page_count_word_com": 1,
+  "page_count_pdf": 1,
+  "is_single_page": true,
+  "populated_fields": [
+    "recipient_name",
+    "recipient_address_line1",
+    "recipient_address_line2",
+    "letter_date",
+    "vehicle_registration_number",
+    "accident_date",
+    "court_location",
+    "insurance_company_name_kruti",
+    "injured_person_name_kruti",
+    "insurance_company_cc_line"
+  ],
+  "blank_fields": [
+    "case_number",
+    "claim_number"
+  ],
+  "unresolved_review_fields": [],
+  "requires_human_review": true,
+  "status": "PASS"
+}

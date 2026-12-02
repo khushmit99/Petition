@@ -1,0 +1,66 @@
+{
+  "petition_copy_19.pdf": {
+    "page_count": 5,
+    "pages_summary": [
+      {
+        "page": 1,
+        "text_length": 1125,
+        "has_selectable_text": true,
+        "image_count": 1
+      },
+      {
+        "page": 2,
+        "text_length": 899,
+        "has_selectable_text": true,
+        "image_count": 1
+      },
+      {
+        "page": 3,
+        "text_length": 856,
+        "has_selectable_text": true,
+        "image_count": 1
+      },
+      {
+        "page": 4,
+        "text_length": 1322,
+        "has_selectable_text": true,
+        "image_count": 1
+      },
+      {
+        "page": 5,
+        "text_length": 1106,
+        "has_selectable_text": true,
+        "image_count": 1
+      }
+    ]
+  },
+  "petition_copy_5_1.pdf": {
+    "page_count": 4,
+    "pages_summary": [
+      {
+        "page": 1,
+        "text_length": 1327,
+        "has_selectable_text": true,
+        "image_count": 1
+      },
+      {
+        "page": 2,
+        "text_length": 1234,
+        "has_selectable_text": true,
+        "image_count": 1
+      },
+      {
+        "page": 3,
+        "text_length": 1848,
+        "has_selectable_text": true,
+        "image_count": 1
+      },
+      {
+        "page": 4,
+        "text_length": 677,
+        "has_selectable_text": true,
+        "image_count": 1
+      }
+    ]
+  }
+}

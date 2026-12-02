@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+~$*
+input_petitions/
+output/runs/
+output/excel_review/
+output/test_phase4/
+output/test_phase5/

@@ -1,0 +1,61 @@
+{
+  "input_file": "samples/petition_copy_19.pdf",
+  "input_sha256": "4E25F83AF623DD81FDDDBAC1AA7BA0BCE824E6DE2AEAC5F24C84A896DDDED445",
+  "master_sha256_before": "D16F9F626B2E970A5ABAE1973986B94DBA056E27F04393A7B4304D8C80782620",
+  "master_sha256_after": "D16F9F626B2E970A5ABAE1973986B94DBA056E27F04393A7B4304D8C80782620",
+  "generated_docx": "output\\pilot_single_run\\generated_letters\\DOC_4E25F83A_petition_copy_19_letter.docx",
+  "generated_pdf": "output\\pilot_single_run\\generated_letters\\DOC_4E25F83A_petition_copy_19_letter.pdf",
+  "rendered_image": "output\\pilot_single_run\\rendered_pages\\DOC_4E25F83A_petition_copy_19_page_1.png",
+  "page_count": 1,
+  "final_acceptance_status": "ACCEPTED",
+  "acceptance_timestamp": "2026-10-11T11:35:48+05:30",
+  "review_decision": "APPROVED_LEAVE_BLANK_PER_R3_02 (case number and claim number); NAMES CORRECTED TO DAMOR BASED ON SOURCE EVIDENCE",
+  "earlier_ocr_readings": {
+    "vehicle_owner": "Narsingh S/o Govardhan Shr (raw OCR token '02) . नरसिंह पिता गोर्वधन SHR')",
+    "driver": "Dariyavsingh S/o Ee Shir (raw OCR token '_ 04). दरियावसिंह पिता ee SHIR')"
+  },
+  "corrected_values": {
+    "vehicle_owner": "Narsingh S/o Govardhan Damor (Hindi: नरसिंह पिता गोर्वधन डामोर)",
+    "driver": "Dariyavsingh S/o Hatu Damor (Hindi: दरियावसिंह पिता हटु डामोर)",
+    "address_line1": "Gram Buchadungri, Tahsil Ranapur",
+    "address_line2": "District - Jhabua M.P."
+  },
+  "source_evidence": {
+    "vehicle_owner": "Page 1 Opponent 02; Page 4 Para 21(b) confirming Opponent 02 is owner of vehicle MP-45-ZK-7118",
+    "driver": "Page 1 Opponent 01; Page 4 Para 21(b) confirming Opponent 01 was driving the vehicle"
+  },
+  "qa_validation": {
+    "passed": true,
+    "issues": [],
+    "metadata": {
+      "pdf_page_count": 1
+    }
+  },
+  "gen_metadata": {
+    "source_file": "petition_copy_19.pdf",
+    "generated_docx": "output\\pilot_single_run\\generated_letters\\DOC_4E25F83A_petition_copy_19_letter.docx",
+    "generated_pdf": "output\\pilot_single_run\\generated_letters\\DOC_4E25F83A_petition_copy_19_letter.pdf",
+    "page_count_word_com": 1,
+    "page_count_pdf": 1,
+    "is_single_page": true,
+    "populated_fields": [
+      "recipient_name",
+      "recipient_address_line1",
+      "recipient_address_line2",
+      "letter_date",
+      "vehicle_registration_number",
+      "accident_date",
+      "court_location",
+      "insurance_company_name_kruti",
+      "injured_person_name_kruti",
+      "insurance_company_cc_line"
+    ],
+    "blank_fields": [
+      "case_number",
+      "claim_number"
+    ],
+    "unresolved_review_fields": [],
+    "requires_human_review": true,
+    "status": "PASS"
+  }
+}

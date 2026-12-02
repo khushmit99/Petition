@@ -1,0 +1,1858 @@
+{
+  "page_setup": {
+    "page_width_mm": 215.9,
+    "page_height_mm": 279.4,
+    "left_margin_mm": 12.7,
+    "right_margin_mm": 15.9,
+    "top_margin_mm": 20.0,
+    "bottom_margin_mm": 0.0,
+    "orientation": "PORTRAIT (0)"
+  },
+  "header_footer": {
+    "header": [
+      {
+        "text": "BANGAR ASSOCIATE\t  \t\t\t\t                INVESTIGATOR",
+        "alignment": "None"
+      },
+      {
+        "text": "    ",
+        "alignment": "CENTER (1)"
+      },
+      {
+        "text": "Office Address – 9/DB, Slice-3, Scheme No. – 78, First Floor, in front of Electric Grid, ",
+        "alignment": "CENTER (1)"
+      },
+      {
+        "text": "Scheme No. –  : 452 010",
+        "alignment": "CENTER (1)"
+      },
+      {
+        "text": "Contact No. – +91 98269-05355 / 0731-4000078, E-Mail Id – bangarsassociate@gmail.com",
+        "alignment": "CENTER (1)"
+      },
+      {
+        "text": "",
+        "alignment": "None"
+      }
+    ],
+    "footer": [
+      {
+        "text": "1",
+        "alignment": "None"
+      },
+      {
+        "text": "\t\t              ",
+        "alignment": "None"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "index": 0,
+      "style": "Normal (Web)",
+      "alignment": "CENTER (1)",
+      "text": "BY REGISTERED AD POST ONLY",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "B",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 1,
+          "text": "Y",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 2,
+          "text": " ",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 3,
+          "text": "REGISTER",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 4,
+          "text": "ED ",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 5,
+          "text": "AD",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 6,
+          "text": " POST ONLY",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "style": "Normal (Web)",
+      "alignment": "CENTER (1)",
+      "text": "WITHOUT PREJUDICE",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "WITHOUT PREJUDICE",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "text": "     ",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "     ",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "text": "Mr. Hare Singh S/o Jam Singh                                                                                                 02-Jun-2026 ",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "Mr. Hare Singh S/o Jam Singh",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 1,
+          "text": "          ",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 2,
+          "text": "          ",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 3,
+          "text": "                                   ",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 4,
+          "text": "             ",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 5,
+          "text": "                             ",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 6,
+          "text": "02",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 7,
+          "text": "-",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 8,
+          "text": "Jun",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 9,
+          "text": "-2026",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 10,
+          "text": " ",
+          "font_name": null,
+          "font_size_pt": null,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "text": "Gularjhiri, Kunj Road ",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "Gularjhiri, Kunj Road",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 1,
+          "text": " ",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "text": "District - Dhar(454 001) M.P.                                                                                                            ",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "District - ",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 1,
+          "text": "Dhar",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 2,
+          "text": "(",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 3,
+          "text": "454",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 4,
+          "text": " ",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 5,
+          "text": "001",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 6,
+          "text": ") M.P.                                                                                                            ",
+          "font_name": "Arial",
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "text": "",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": []
+    },
+    {
+      "index": 7,
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "text": "fo\"k; % eks nq nk vf/k u- \t%  0000/2026",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "fo\"k; % eks nq nk vf/k",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 1,
+          "text": " ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 2,
+          "text": "u- ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 3,
+          "text": "\t",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 4,
+          "text": "% ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 5,
+          "text": " ",
+          "font_name": "Arial",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 6,
+          "text": "0000/2026",
+          "font_name": "Arial",
+          "font_size_pt": 10.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "text": "okgu Ø- \t    \t\t:  MP-11-NH-0507",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "okgu Ø- ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 1,
+          "text": "\t    ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 2,
+          "text": "\t",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 3,
+          "text": "\t",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 4,
+          "text": ":",
+          "font_name": "Arial",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 5,
+          "text": "  ",
+          "font_name": "Arial",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 6,
+          "text": "MP-11-NH-0507",
+          "font_name": "Arial",
+          "font_size_pt": 10.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "text": "nq?kZVuk fnukad \t       \t%  31/01/2026",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "nq?kZVuk fnukad ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 1,
+          "text": "\t       ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 2,
+          "text": "\t",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 3,
+          "text": "%  ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 4,
+          "text": "31/01/2026",
+          "font_name": "Arial",
+          "font_size_pt": 10.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "text": "CLAIM NO. -           \t:  3397321970",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "CLAIM NO. -",
+          "font_name": null,
+          "font_size_pt": null,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 1,
+          "text": "           ",
+          "font_name": null,
+          "font_size_pt": 14.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 2,
+          "text": "\t",
+          "font_name": null,
+          "font_size_pt": 14.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 3,
+          "text": ":  ",
+          "font_name": null,
+          "font_size_pt": 14.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 4,
+          "text": "3397321970",
+          "font_name": null,
+          "font_size_pt": null,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "text": "                               COURT LOCATION \t\t:  Indore(MADHYA PRADESH)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "                               ",
+          "font_name": null,
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 1,
+          "text": "COURT",
+          "font_name": null,
+          "font_size_pt": null,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 2,
+          "text": " ",
+          "font_name": null,
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 3,
+          "text": "LOCATION ",
+          "font_name": null,
+          "font_size_pt": null,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 4,
+          "text": "\t",
+          "font_name": null,
+          "font_size_pt": null,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 5,
+          "text": "\t",
+          "font_name": null,
+          "font_size_pt": null,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 6,
+          "text": ":  ",
+          "font_name": null,
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 7,
+          "text": "Indore",
+          "font_name": null,
+          "font_size_pt": 11.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 8,
+          "text": "(",
+          "font_name": null,
+          "font_size_pt": 10.0,
+          "bold": true,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 9,
+          "text": "MADHYA PRADESH)",
+          "font_name": null,
+          "font_size_pt": 10.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "style": "Normal (Web)",
+      "alignment": "JUSTIFY (3)",
+      "text": "egksn;]",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "egksn;]",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "style": "Normal",
+      "alignment": "JUSTIFY (3)",
+      "text": "      eq>s pksykeaMye ,e ,l TkUkjy ba’;ksjsal dEiuh fy- dh vksj ls mDr n’kkZ;s Xk;s izdj.k es Lora= takp gsrq fu;qDr fd;k x;k gSA vr% vkidks lwfpr fd;k tkrk gS fd vkids okgu Ø- MP-11-NH-0507 }kjk gqbZ dfFkr nq?kZVuk fnukad 31/01/2026 dks Jhefr yhyk mQZ yhykckbZ ifr eukst dks pksVas yxus ls ?kk;y crk",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "      eq>s ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 1,
+          "text": "pksykeaMye ,e ,l",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 2,
+          "text": " TkUkjy ba",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 3,
+          "text": "’;ksjsal d",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 4,
+          "text": "Eiuh fy- dh vksj ls",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 5,
+          "text": " mDr n’kkZ;s Xk;s izdj.k es Lor",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 6,
+          "text": "a= takp gsrq fu;qDr fd;k x;k gS",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 7,
+          "text": "A vr% ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 8,
+          "text": "vkidks lwfpr fd;k tkrk gS fd vkids okgu ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 9,
+          "text": "Ø-",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 10,
+          "text": " ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 11,
+          "text": "MP-11-NH-0507",
+          "font_name": "Arial",
+          "font_size_pt": null,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 12,
+          "text": " ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 13,
+          "text": "}kjk gqbZ dfFkr nq?",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 14,
+          "text": "kZVuk fnukad ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 15,
+          "text": "31/01/2026",
+          "font_name": "Arial",
+          "font_size_pt": null,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 16,
+          "text": " ",
+          "font_name": "Arial",
+          "font_size_pt": null,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 17,
+          "text": "dk",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 18,
+          "text": "s",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 19,
+          "text": " Jhefr",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 20,
+          "text": " ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 21,
+          "text": "yhyk mQZ yhykckbZ ifr eukst",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 22,
+          "text": " d",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 23,
+          "text": "ks",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 13.5,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 24,
+          "text": " ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 25,
+          "text": "pksVas yxus ls ?kk;y ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 26,
+          "text": "crk;k x;k gSA",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "style": "Normal (Web)",
+      "alignment": "JUSTIFY (3)",
+      "text": "Jhefr yhyk mQZ yhykckbZ ifr eukst }kjk mDr nq?kZVuk ds fy, vkids fo:/n nkok fd;k gS vkidks Hkh U;k;ky; }kjk Hkstk x;k leUl izkIr gks pqdk gksxkA",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "Jhefr yhyk mQZ yhykckbZ ifr eukst",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 1,
+          "text": " ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 2,
+          "text": "}kjk ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 3,
+          "text": "mDr ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 4,
+          "text": "nq?kZVuk ds fy, vkids fo:/n nkok fd;k gS vkidks Hkh U;k;ky; }kjk Hkstk x;k leUl izkIr gks pqdk gksxkA",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "style": "Normal (Web)",
+      "alignment": "JUSTIFY (3)",
+      "text": "bl nkos ds lEcU/k es fuEu nLrkost 'kh?kz vfr 'kh?kz gekjs dk;kZy; es Hksts rkfd ge ,e-,-lh-Vh dsl u- 0000/2026 es vkxs dh mi;qDr dk;Zokgh dj ldsA ",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "bl nkos ds lEcU/k es fuEu nLrkost 'kh?kz vfr 'kh?kz gekjs dk;kZy; es Hksts rkfd ge ,e-,-lh-Vh dsl u- ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 1,
+          "text": "0000/2026",
+          "font_name": "Arial",
+          "font_size_pt": 10.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 2,
+          "text": " ",
+          "font_name": "Arial",
+          "font_size_pt": 10.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 3,
+          "text": "es ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 4,
+          "text": "vkxs dh mi;qDr dk;Zokgh dj ldsA ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "text": " ",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": " ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "text": "jftLVªs'ku dh izekf.kr izfrfyfi A ",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "jftLVªs'ku dh izekf.kr izfrfyfi A ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "text": "IkkWfylh dh izekf.kr izfrfyfi A",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "I",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 1,
+          "text": "kk",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 2,
+          "text": "W",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 3,
+          "text": "fylh dh izekf.kr izfrfyfi A",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "text": ",Q- vkbZ- vkj- dkWWih ",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": ",Q-",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 1,
+          "text": " ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 2,
+          "text": "vkbZ-",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 3,
+          "text": " ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 4,
+          "text": "vkj- dkWWih ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "text": "okgu pkyd dk ?kVuk fnukad dk yk;lsal rFkk mlds vkids fu;kstu es gksus rFkk osru @ HkRrs vkfn ds lEca/k es nLrkostks vxj ykkxw gks rks A",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "okgu pkyd dk ?kVuk fnukad dk yk;lsal rFkk mlds vkids fu;kstu es gksus rFkk osru @ HkRrs vkfn ds lEca/k es nLrkostks vxj ykkxw gks rks A",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "style": "Normal",
+      "alignment": "JUSTIFY (3)",
+      "text": "lkFk gh vkids ,ao okgu pkyd ds ?kVuk ckcn fyf[kr dFku A",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "lkFk gh vkids ,ao okgu pkyd ds ?kVuk ckcn fyf[kr dFku A",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "text": "xokg ds uke tks nq?kZVuk ds le; mifLFkr FksA",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "xokg ds uke tks nq?kZVuk ds le; mifLFkr FksA",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "text": "ijfeV dh izekf.kr izfrfyfiA",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "ijfeV dh izekf.kr izfrfyfi",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 1,
+          "text": "A",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "text": "fQVusl dh izekf.kr izfrfyfiA",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "fQVusl dh izekf.kr izfrfyfi",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 1,
+          "text": "A",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "text": "",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": []
+    },
+    {
+      "index": 26,
+      "style": "Normal",
+      "alignment": "JUSTIFY (3)",
+      "text": "vr% mijksDr lanHkksZ es vkils visf{kr gS fd vki Åij pkgs x;s leLr nLrkost] ?kVuk dk lgh fooj.k rFkk vU; pkgh xbZ lEcf/kr tkudkjh iq.kZ #i ls O;ofLFkr dj lwpuki= izkIrh ds 15 fnol ds Hkhrj vko';d #i ls dEiuh dk;kZy; es izsf’kr djs A ",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "vr% mijksDr lanHkksZ es vkils visf{kr gS fd vki Åij pkgs x;s leLr nLrkost] ?kVuk dk lgh fooj.k rFkk vU; pkgh xbZ lEcf/kr tkudkjh iq.kZ #i ls O;ofLFkr dj lwpuki= izkIrh ds 15 fnol ds Hkhrj vko';d #i ls",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 1,
+          "text": "es ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 2,
+          "text": "izsf’kr djs A ",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "style": "Normal (Web)",
+      "alignment": "JUSTIFY (3)",
+      "text": "vU;Fkk vkids vlg;ksx ls bl dsl eas vkids fo:/n gq, ifj.kke ds vki Lo;a ftEesnkj gksxasA vkSj vf/kd tkudkjh ds fy;s v/kksgLrk{kjdrkZ ls laEidZ djsaA",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "vU;Fkk vkids vlg;ksx ls bl dsl eas vkids fo:/n gq, ifj.kke ds vki Lo;a ftEesn",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 1,
+          "text": "k",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        },
+        {
+          "index": 2,
+          "text": "j gksxasA vkSj vf/kd tkudkjh ds fy;s v/kksgLrk{kjdrkZ ls laEidZ djsaA",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "text": "/kU;okn",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "/kU;okn",
+          "font_name": "Kruti Dev 010",
+          "font_size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": true
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "style": "Normal",
+      "alignment": "None",
+      "text": "Regard’s,",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "Regard’s,",
+          "font_name": "Century Gothic",
+          "font_size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "style": "Normal",
+      "alignment": "RIGHT (2)",
+      "text": "(BANGAR ASSOCIATE)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "(BANGAR",
+          "font_name": "Century Gothic",
+          "font_size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 1,
+          "text": " ASSOCIATE",
+          "font_name": "Century Gothic",
+          "font_size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 2,
+          "text": ")",
+          "font_name": "Century Gothic",
+          "font_size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "style": "Normal",
+      "alignment": "JUSTIFY (3)",
+      "text": "                                                                                                                                    INVESTIGATOR",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "                                                                                                                                    INVESTIGATOR",
+          "font_name": "Century Gothic",
+          "font_size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "style": "Normal",
+      "alignment": "JUSTIFY (3)",
+      "text": "\tCC: 1. Cholamandalam M S General Insurance Ltd., Indore branch.",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": [
+        {
+          "index": 0,
+          "text": "\t",
+          "font_name": "Century Gothic",
+          "font_size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 1,
+          "text": "CC: 1. ",
+          "font_name": "Century Gothic",
+          "font_size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 2,
+          "text": "C",
+          "font_name": "Century Gothic",
+          "font_size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 3,
+          "text": "holamandalam ",
+          "font_name": "Century Gothic",
+          "font_size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 4,
+          "text": "M",
+          "font_name": "Century Gothic",
+          "font_size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 5,
+          "text": " ",
+          "font_name": "Century Gothic",
+          "font_size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 6,
+          "text": "S",
+          "font_name": "Century Gothic",
+          "font_size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 7,
+          "text": " ",
+          "font_name": "Century Gothic",
+          "font_size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 8,
+          "text": "G",
+          "font_name": "Century Gothic",
+          "font_size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 9,
+          "text": "eneral ",
+          "font_name": "Century Gothic",
+          "font_size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 10,
+          "text": "I",
+          "font_name": "Century Gothic",
+          "font_size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 11,
+          "text": "nsurance",
+          "font_name": "Century Gothic",
+          "font_size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 12,
+          "text": " Ltd.",
+          "font_name": "Century Gothic",
+          "font_size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 13,
+          "text": ", Indore branch",
+          "font_name": "Century Gothic",
+          "font_size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        },
+        {
+          "index": 14,
+          "text": ".",
+          "font_name": "Century Gothic",
+          "font_size_pt": 11.0,
+          "bold": null,
+          "italic": null,
+          "highlight": null,
+          "is_kruti_dev": false
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "text": "",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": []
+    },
+    {
+      "index": 34,
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "text": "",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "runs": []
+    }
+  ],
+  "tables": []
+}

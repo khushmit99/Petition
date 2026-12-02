@@ -1,0 +1,133 @@
+{
+  "petition_record_version": "1.0",
+  "source_file": "petition_copy_5_1.pdf",
+  "case": {
+    "case_number": null,
+    "claim_number": null,
+    "court_name": "मोटर दुर्घटना दावा अधिकरण, इन्दौर",
+    "court_location": "Indore(MADHYA PRADESH)",
+    "filing_date": null,
+    "notice_issue_date": null,
+    "next_hearing_date": null,
+    "claim_amount_inr": "10,00,000",
+    "confidence": 0.95,
+    "source_evidence": "मोटर दुर्घटना दावा अधिकरण, इन्दौर",
+    "source_page": 1
+  },
+  "parties": [
+    {
+      "role": "claimant",
+      "name_hindi": "धर्मेन्द्र परमार पिता श्री रामप्रसाद परमार",
+      "name_english": "Dharmendra Parmar S/o Shri Ramprasad Parmar",
+      "age": 49,
+      "address_line1": "440, मरीमाता का बगीचा, ot इंदौर , इन्दौर (म.प्र.",
+      "address_line2": "District - Indore (M.P.)",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "claimant_count": 1,
+      "has_co_claimants": false,
+      "co_claimants_suffix": null,
+      "confidence": 0.95,
+      "review_flag": false,
+      "had_latin_noise": false,
+      "source_page": 1,
+      "source_evidence": "धर्मेन्द्र परमार पिता श्री रामप्रसाद परमार"
+    },
+    {
+      "role": "driver",
+      "name_hindi": null,
+      "name_english": null,
+      "address_line1": null,
+      "address_line2": null,
+      "confidence": 0.85,
+      "review_flag": true,
+      "source_page": 1,
+      "source_evidence": "4. आयकर का वर्णन + दुर्घटना का स्थान, दिनांक एवं समय . संबंधित थाना क्षेत्र घटना का विवरण क्षतिय",
+      "notes": "Driver name/address left blank (dots) in filed petition."
+    },
+    {
+      "role": "vehicle_owner",
+      "name_hindi": null,
+      "name_english": null,
+      "address_line1": null,
+      "address_line2": null,
+      "confidence": 0.85,
+      "review_flag": true,
+      "source_page": 1,
+      "source_evidence": "पंजीकृत मालिक (dots in filed petition)",
+      "notes": "Vehicle owner name/address left blank (dots) in filed petition."
+    },
+    {
+      "role": "insurance_company",
+      "short_slug": "bajaj",
+      "name_hindi": "4.... बजाज एलायंस जनरल इंश्योरेंस कम्पनी लिमिटेड,",
+      "name_english": "Bajaj Allianz General Insurance Co. Ltd.",
+      "name_kruti_dev": "ctkt ,fy;kat TkUkjy ba’;ksjsal dEiuh fy-",
+      "branch": "Indore branch",
+      "primary_branch": "Indore",
+      "cc_line": "CC: 1. Bajaj Allianz General Insurance Co. Ltd., Indore branch.",
+      "confidence": 0.95,
+      "review_flag": false,
+      "source_page": 1,
+      "source_evidence": "Page 1: 4.... बजाज एलायंस जनरल इंश्योरेंस कम्पनी लिमिटेड,; Page 1: (वाहन बस क्र. MPOSPA0842 की बीमा कम्पनी) ला; Page 3: बीमाकर्ताजुका नाम. : प्रतिप्रार्थी क्रमांक 04 अनुसार।"
+    },
+    {
+      "role": "injured_person",
+      "name_hindi": "धर्मेन्द्र परमार पिता श्री रामप्रसाद परमार",
+      "name_english": "Dharmendra Parmar S/o Shri Ramprasad Parmar",
+      "injury_type": "injury",
+      "is_same_as_claimant": true,
+      "confidence": 0.95,
+      "review_flag": false,
+      "had_latin_noise": false,
+      "source_page": 1,
+      "source_evidence": "घायल का नाम :. धर्मेन्द्र परमार पिंता श्री रामप्रसाद परमार"
+    }
+  ],
+  "vehicle": {
+    "registration_number": "MP-09-PA-0842",
+    "vehicle_type": "बस (Heavy Passenger Vehicle)",
+    "confidence": 0.95,
+    "raw_candidates": [
+      "MP09PA0842",
+      "MPOSPA0842",
+      "MPO9PA0842",
+      "MPOSPA0842",
+      "MPO9PA0842",
+      "MPO9PANB42",
+      "MPOSPA0842",
+      "MPOSPA0842",
+      "MPOSPA0842",
+      "MPOSPA0842"
+    ],
+    "source_evidence": "MP09PA0842",
+    "source_page": 0,
+    "review_flag": false
+  },
+  "accident": {
+    "date": "20/06/2026",
+    "time": "शाम 6:00 बजे",
+    "location": "देवासनाका वाईन शॉप के पास",
+    "police_station": "लसुडिया",
+    "crime_number": "006/2026",
+    "confidence": 0.95,
+    "source_evidence": "घटना. दिनांक. 20/06/2026",
+    "source_page": 2
+  },
+  "extraction_report": {
+    "source_file": "petition_copy_5_1.pdf",
+    "overall_confidence": 0.8,
+    "requires_human_review": true,
+    "missing_fields": [
+      "case.case_number (blank on filing)",
+      "driver.name (placeholder dots in petition)",
+      "vehicle_owner.name (placeholder dots in petition)"
+    ],
+    "parties_extracted_count": 5,
+    "claimant_count": 1,
+    "has_co_claimants": false,
+    "co_claimants_suffix": null,
+    "combined_driver_owner": false,
+    "ocr_engine": "Tesseract 5.x (hin+eng, 300 DPI)"
+  }
+}
